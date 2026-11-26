@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-19T22:38:29.152Z",
-  "rotationIndex": 5,
+  "lastUpdated": "2026-11-26T23:40:47.589Z",
+  "rotationIndex": 0,
   "topics": [
     {
       "id": "loc-1",
@@ -285,7 +285,7 @@
         "bergen county"
       ],
       "primaryKeyword": "drywall repair Rutherford NJ",
-      "generated": false
+      "generated": true
     },
     {
       "id": "loc-16",
